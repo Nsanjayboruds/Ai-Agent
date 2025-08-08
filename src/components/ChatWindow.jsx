@@ -42,7 +42,7 @@ export default function ChatWindow() {
 
     const speak = async (text) => {
         const apiKey = import.meta.env.VITE_ELEVENLABS_API_KEY;
-        const voiceId = "FUfBrNit0NNZAwb58KWH"; 
+        const voiceId = "g6xIsTj2HwM6VR4iXFCw"; 
         const response = await axios.post(
             `https://api.elevenlabs.io/v1/text-to-speech/${voiceId}`,
             {

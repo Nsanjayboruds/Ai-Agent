@@ -1,7 +1,7 @@
 import axios from "axios";
 
 export async function speakWithElevenLabs(text) {
-  const voiceId = "FUfBrNit0NNZAwb58KWH";
+  const voiceId = "g6xIsTj2HwM6VR4iXFCw";
   const apiKey = import.meta.env.VITE_ELEVENLABS_API_KEY;
 
   const response = await axios.post(
